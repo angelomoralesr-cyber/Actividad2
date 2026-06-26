@@ -1,0 +1,31 @@
+{
+  "ordenes": [
+    {
+      "id": 1,
+      "cliente": "Juan Pérez",
+      "producto": "Notebook Lenovo IdeaPad 3",
+      "cantidad": 2,
+      "precioUnitario": 650000,
+      "estado": "Pendiente",
+      "fecha": "2026-06-25"
+    },
+    {
+      "id": 2,
+      "cliente": "María González",
+      "producto": "Monitor Samsung 24 pulgadas",
+      "cantidad": 1,
+      "precioUnitario": 185000,
+      "estado": "Enviado",
+      "fecha": "2026-06-24"
+    },
+    {
+      "id": 3,
+      "cliente": "Carlos Rojas",
+      "producto": "Teclado Mecánico Redragon",
+      "cantidad": 3,
+      "precioUnitario": 42000,
+      "estado": "Entregado",
+      "fecha": "2026-06-23"
+    }
+  ]
+}
